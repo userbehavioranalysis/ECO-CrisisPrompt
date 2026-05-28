@@ -1,0 +1,14 @@
+{
+  "model": "RoBERTa-base",
+  "task": "cb_informativeness",
+  "seed": 123,
+  "num_train": 109796,
+  "num_test": 31095,
+  "num_classes": 2,
+  "fit_time_s": 156.71,
+  "gpu_memory_peak_gb": 2.43,
+  "f1": 0.889970477938243,
+  "precision": 0.8818320771622833,
+  "recall": 0.8982604960807473,
+  "false_negative_rate": 0.10173950391925266
+}

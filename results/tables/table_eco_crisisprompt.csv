@@ -1,0 +1,4 @@
+accuracy	beam_width	critical_recall_macro	dev_improvement	dev_reward_best	dev_reward_initial	elapsed_s	f1	macro_f1	method	model	num_examples	num_few_shot	num_iterations	parse_success_rate	precision	recall	task	test_samples	total_calls	total_cost_usd	total_tokens
+			0.03509958979997463	0.822429906542056	0.7873303167420814	4736.6	0.7134502923976608		idap_ape	qwen3.5:27b	5		3		0.8632075471698113	0.6079734219269103	cb_informativeness	500	3403	0.0	
+0.796	2		0.09790859788359774	0.9071928571428571	0.8092842592592594	11137.0	0.8204225352112676		no_component_localization	qwen3.5:27b		5	3	1.0	0.8726591760299626	0.7740863787375415	cb_informativeness	500	4985	0.0	4909546
+0.656	2	0.44898902713540195	0.023987520016958253	0.7069496008878707	0.6829620808709125	1.9		0.4010050069680977	no_component_localization	qwen3.5:27b		5	3	1.0			cb_humanitarian	500	4985	0.0	5891703

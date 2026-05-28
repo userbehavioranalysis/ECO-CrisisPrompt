@@ -1,0 +1,2 @@
+method	task	model	num_iterations	num_examples	dev_reward_initial	dev_reward_best	dev_improvement	test_samples	elapsed_s	f1	precision	recall	total_cost_usd	total_calls
+idap_ape	cb_informativeness	qwen3.5:27b	3	5	0.7873303167420814	0.822429906542056	0.03509958979997463	500	4736.6	0.7134502923976608	0.8632075471698113	0.6079734219269103	0.0	3403

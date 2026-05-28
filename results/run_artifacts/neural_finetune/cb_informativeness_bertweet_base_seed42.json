@@ -1,0 +1,14 @@
+{
+  "model": "BERTweet-base",
+  "task": "cb_informativeness",
+  "seed": 42,
+  "num_train": 109796,
+  "num_test": 31095,
+  "num_classes": 2,
+  "fit_time_s": 280.83,
+  "gpu_memory_peak_gb": 2.58,
+  "f1": 0.8957711051721428,
+  "precision": 0.87482088024565,
+  "recall": 0.9177493825834855,
+  "false_negative_rate": 0.08225061741651454
+}

@@ -1,0 +1,21 @@
+{
+  "method": "textgrad_eco_c_qwen3.5_27b_qwen3.5_4b",
+  "task": "cb_humanitarian",
+  "optimizer_model": "qwen3.5:27b",
+  "evaluator_model": "qwen3.5:4b",
+  "num_iterations": 5,
+  "patience": 2,
+  "num_candidates": 2,
+  "dev_reward_initial": 0.6175666856695126,
+  "dev_reward_best": 0.6948705551153828,
+  "dev_improvement": 0.0773038694458702,
+  "test_samples": 500,
+  "parse_success_rate": 1.0,
+  "optimizer_calls": 238,
+  "evaluator_calls": 1900,
+  "total_latency_s": 1154.5,
+  "elapsed_s": 816.3,
+  "macro_f1": 0.41993754443885795,
+  "accuracy": 0.638,
+  "critical_recall_macro": 0.49272305821553425
+}

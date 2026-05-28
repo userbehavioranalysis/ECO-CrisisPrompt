@@ -1,0 +1,3 @@
+{"timestamp": "2026-05-17T12:28:21.018795", "event": "phase_milestone", "phase": "phase_c", "status": "completed", "models": ["bertweet_base"], "tasks": ["humaid_standard"], "num_seeds": 1, "total_runs": 1}
+{"timestamp": "2026-05-17T14:50:48.639013", "event": "phase_milestone", "phase": "phase_c", "status": "completed", "models": ["bertweet_base"], "tasks": ["cb_humanitarian"], "num_seeds": 2, "total_runs": 1}
+{"timestamp": "2026-05-17T15:19:08.327234", "event": "phase_milestone", "phase": "phase_c", "status": "completed", "models": ["roberta_base", "bertweet_base"], "tasks": ["cb_informativeness"], "num_seeds": 3, "total_runs": 2}

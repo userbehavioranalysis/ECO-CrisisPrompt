@@ -1,0 +1,78 @@
+{
+  "model": "BERTweet-base",
+  "task": "humaid_standard",
+  "seed": 123,
+  "num_train": 28802,
+  "num_test": 8157,
+  "num_classes": 10,
+  "fit_time_s": 515.66,
+  "gpu_memory_peak_gb": 2.58,
+  "accuracy": 0.7849699644477136,
+  "macro_f1": 0.6735132683293226,
+  "weighted_f1": 0.779443303732275,
+  "critical_recall_macro": 0.7174702531786119,
+  "critical_recall_weighted": 0.8947791164658635,
+  "critical_recall_worst": 0.0,
+  "per_class": {
+    "caution_and_advice": {
+      "precision": 0.7022900763358778,
+      "recall": 0.6344827586206897,
+      "f1": 0.6666666666666666,
+      "support": 435
+    },
+    "displaced_people_and_evacuations": {
+      "precision": 0.8482905982905983,
+      "recall": 0.9407582938388626,
+      "f1": 0.8921348314606742,
+      "support": 422
+    },
+    "infrastructure_and_utility_damage": {
+      "precision": 0.84375,
+      "recall": 0.8969335604770017,
+      "f1": 0.8695293146160198,
+      "support": 1174
+    },
+    "injured_or_dead_people": {
+      "precision": 0.9296148738379814,
+      "recall": 0.958904109589041,
+      "f1": 0.9440323668240054,
+      "support": 730
+    },
+    "missing_or_found_people": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4
+    },
+    "not_humanitarian": {
+      "precision": 0.41612200435729846,
+      "recall": 0.5261707988980716,
+      "f1": 0.46472019464720193,
+      "support": 363
+    },
+    "other_relevant_information": {
+      "precision": 0.6483812949640287,
+      "recall": 0.4948524365133837,
+      "f1": 0.5613079019073569,
+      "support": 1457
+    },
+    "requests_or_urgent_needs": {
+      "precision": 0.6643835616438356,
+      "recall": 0.6006191950464397,
+      "f1": 0.6308943089430894,
+      "support": 323
+    },
+    "rescue_volunteering_or_donation_effort": {
+      "precision": 0.8301886792452831,
+      "recall": 0.9076063601203266,
+      "f1": 0.8671730650790392,
+      "support": 2327
+    },
+    "sympathy_and_support": {
+      "precision": 0.8547297297297297,
+      "recall": 0.8232104121475055,
+      "f1": 0.8386740331491712,
+      "support": 922
+    }
+  }
+}

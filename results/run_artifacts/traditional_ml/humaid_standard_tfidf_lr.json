@@ -1,0 +1,76 @@
+{
+  "model": "tfidf_lr",
+  "fit_time_s": 0.95,
+  "infer_time_s": 0.09,
+  "num_train": 28802,
+  "num_test": 8157,
+  "accuracy": 0.7413264680642393,
+  "macro_f1": 0.6673596318202177,
+  "weighted_f1": 0.743688841715856,
+  "critical_recall_macro": 0.7321232497367473,
+  "critical_recall_weighted": 0.8293172690763052,
+  "critical_recall_worst": 0.25,
+  "per_class": {
+    "caution_and_advice": {
+      "precision": 0.591792656587473,
+      "recall": 0.6298850574712643,
+      "f1": 0.6102449888641426,
+      "support": 435
+    },
+    "displaced_people_and_evacuations": {
+      "precision": 0.8808411214953271,
+      "recall": 0.8933649289099526,
+      "f1": 0.8870588235294118,
+      "support": 422
+    },
+    "infrastructure_and_utility_damage": {
+      "precision": 0.8298555377207063,
+      "recall": 0.8807495741056218,
+      "f1": 0.8545454545454545,
+      "support": 1174
+    },
+    "injured_or_dead_people": {
+      "precision": 0.9102902374670184,
+      "recall": 0.9452054794520548,
+      "f1": 0.9274193548387096,
+      "support": 730
+    },
+    "missing_or_found_people": {
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1": 0.3333333333333333,
+      "support": 4
+    },
+    "not_humanitarian": {
+      "precision": 0.32754342431761785,
+      "recall": 0.36363636363636365,
+      "f1": 0.34464751958224543,
+      "support": 363
+    },
+    "other_relevant_information": {
+      "precision": 0.5656140350877193,
+      "recall": 0.5531914893617021,
+      "f1": 0.5593337959750173,
+      "support": 1457
+    },
+    "requests_or_urgent_needs": {
+      "precision": 0.4726027397260274,
+      "recall": 0.6408668730650154,
+      "f1": 0.5440210249671484,
+      "support": 323
+    },
+    "rescue_volunteering_or_donation_effort": {
+      "precision": 0.8454038997214485,
+      "recall": 0.7825526428878384,
+      "f1": 0.8127650078107566,
+      "support": 2327
+    },
+    "sympathy_and_support": {
+      "precision": 0.8392857142857143,
+      "recall": 0.764642082429501,
+      "f1": 0.8002270147559591,
+      "support": 922
+    }
+  },
+  "task": "humaid_standard"
+}

@@ -1,0 +1,28 @@
+accuracy	critical_recall_macro	elapsed_s	f1	macro_f1	method	model	num_samples	parse_success_rate	precision	prediction_agreement	recall	skip_reason	skipped	task	variant
+0.702	0.5712281295656202	1090.0		0.5015603149962108	ECO-CrisisPrompt	qwen3.5:27b	500	1.0		0.91			False	humaid_standard	label_order_shuffle
+0.672	0.5165334841843946	977.5		0.47991749594968	ECO-CrisisPrompt	qwen3.5:27b	500	1.0		0.908			False	humaid_standard	prompt_paraphrase
+0.678	0.5774336611671358	1017.1		0.4976436614391062	ECO-CrisisPrompt	qwen3.5:27b	500	1.0		0.946			False	humaid_standard	few_shot_reorder
+0.694	0.5171600506004347	947.4		0.4823500869890157	zero_shot	qwen3.5:27b	500	1.0		0.934			False	humaid_standard	label_order_shuffle
+0.704	0.5286349760657568	963.9		0.49284495180002463	zero_shot	qwen3.5:27b	500	1.0		0.968			False	humaid_standard	prompt_paraphrase
+					zero_shot	qwen3.5:27b	500					no_few_shot_examples	True	humaid_standard	few_shot_reorder
+0.694	0.5171600506004347	0.2		0.4823500869890157	ProTeGi	qwen3.5:27b	500	1.0		0.934			False	humaid_standard	label_order_shuffle
+0.704	0.5286349760657568	0.2		0.49284495180002463	ProTeGi	qwen3.5:27b	500	1.0		0.968			False	humaid_standard	prompt_paraphrase
+					ProTeGi	qwen3.5:27b	500					no_few_shot_examples	True	humaid_standard	few_shot_reorder
+0.688	0.6096218849296825	1063.7		0.4829604991352614	ECO-CrisisPrompt	qwen3.5:27b	500	1.0		0.878			False	cb_humanitarian	label_order_shuffle
+0.666	0.5868627812882259	928.2		0.4475999947240405	ECO-CrisisPrompt	qwen3.5:27b	500	1.0		0.874			False	cb_humanitarian	prompt_paraphrase
+0.706	0.612359672551191	1004.3		0.4680920074808615	ECO-CrisisPrompt	qwen3.5:27b	500	1.0		0.956			False	cb_humanitarian	few_shot_reorder
+0.666	0.6008439551531207	906.8		0.46507405176689426	zero_shot	qwen3.5:27b	500	1.0		0.962			False	cb_humanitarian	label_order_shuffle
+0.674	0.6453361706439682	930.0		0.4723629190260953	zero_shot	qwen3.5:27b	500	1.0		0.968			False	cb_humanitarian	prompt_paraphrase
+					zero_shot	qwen3.5:27b	500					no_few_shot_examples	True	cb_humanitarian	few_shot_reorder
+0.666	0.6008439551531207	0.1		0.46507405176689426	ProTeGi	qwen3.5:27b	500	1.0		0.962			False	cb_humanitarian	label_order_shuffle
+0.674	0.6453361706439682	0.2		0.4723629190260953	ProTeGi	qwen3.5:27b	500	1.0		0.968			False	cb_humanitarian	prompt_paraphrase
+					ProTeGi	qwen3.5:27b	500					no_few_shot_examples	True	cb_humanitarian	few_shot_reorder
+		945.5	0.7906137184115524		ECO-CrisisPrompt	qwen3.5:27b	500	1.0	0.8656126482213439	0.946	0.7275747508305648		False	cb_informativeness	label_order_shuffle
+		893.6	0.7551401869158878		ECO-CrisisPrompt	qwen3.5:27b	500	1.0	0.8632478632478633	0.904	0.6710963455149501		False	cb_informativeness	prompt_paraphrase
+		914.4	0.825938566552901		ECO-CrisisPrompt	qwen3.5:27b	500	1.0	0.8491228070175438	0.974	0.8039867109634552		False	cb_informativeness	few_shot_reorder
+		928.5	0.7184466019417476		zero_shot	qwen3.5:27b	500	1.0	0.8644859813084113	0.986	0.6146179401993356		False	cb_informativeness	label_order_shuffle
+		940.8	0.7035573122529645		zero_shot	qwen3.5:27b	500	1.0	0.8682926829268293	0.988	0.5913621262458472		False	cb_informativeness	prompt_paraphrase
+					zero_shot	qwen3.5:27b	500					no_few_shot_examples	True	cb_informativeness	few_shot_reorder
+		917.1	0.7803992740471869		ProTeGi	qwen3.5:27b	500	1.0	0.86	0.868	0.7142857142857143		False	cb_informativeness	label_order_shuffle
+		1007.0	0.8490878938640133		ProTeGi	qwen3.5:27b	500	1.0	0.847682119205298	0.98	0.8504983388704319		False	cb_informativeness	prompt_paraphrase
+					ProTeGi	qwen3.5:27b	500					no_few_shot_examples	True	cb_informativeness	few_shot_reorder

@@ -1,0 +1,8 @@
+method	optimizer_model	evaluator_model	task	test_samples	accuracy	macro_f1	critical_recall_macro	parse_success_rate	total_calls	source
+TextGrad-ECO	qwen3.5:27b	qwen3.5:0.8b	humaid_standard	500	0.2940	0.2377	0.4373	0.9980	2491	outputs/runs/textgrad_eco/qwen3.5_27b_eval_qwen3.5_0.8b/textgrad_eco/humaid_standard_summary.json
+TextGrad-ECO	qwen3.5:27b	qwen3.5:2b	humaid_standard	500	0.4100	0.3271	0.3499	0.9980	1775	outputs/runs/textgrad_eco/qwen3.5_27b_eval_qwen3.5_2b/textgrad_eco/humaid_standard_summary.json
+TextGrad-ECO	qwen3.5:27b	qwen3.5:4b	humaid_standard	500	0.6180	0.4212	0.5187	1.0000	1775	outputs/runs/textgrad_eco/qwen3.5_27b_eval_qwen3.5_4b/textgrad_eco/humaid_standard_summary.json
+TextGrad-ECO	qwen3.5:27b	qwen3.5:9b	humaid_standard	500	0.6640	0.4559	0.5558	1.0000	1775	outputs/runs/textgrad_eco/qwen3.5_27b_eval_qwen3.5_9b/textgrad_eco/humaid_standard_summary.json
+SA-ECO	qwen3.5:27b	qwen3.5:4b	humaid_standard	500	0.6320	0.4602	0.5416	1.0000	1470	outputs/runs/sa_eco/qwen3.5_27b_eval_qwen3.5_4b/sa_eco/humaid_standard_summary.json
+MCTS-ECO	qwen3.5:27b	qwen3.5:4b	humaid_standard	500	0.6180	0.4212	0.5187	1.0000	1985	outputs/runs/mcts_eco/qwen3.5_27b_eval_qwen3.5_4b/mcts_eco/humaid_standard_summary.json
+27B Zero-Shot		qwen3.5:27b	humaid_standard	500	0.6940	0.4844	0.5213	1.0000		outputs/tables/table_full_comparison.csv

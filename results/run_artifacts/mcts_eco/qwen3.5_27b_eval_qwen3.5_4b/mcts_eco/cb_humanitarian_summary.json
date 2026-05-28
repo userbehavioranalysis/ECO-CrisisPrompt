@@ -1,0 +1,21 @@
+{
+  "method": "mcts_eco_c_qwen3.5_27b_qwen3.5_4b",
+  "task": "cb_humanitarian",
+  "optimizer_model": "qwen3.5:27b",
+  "evaluator_model": "qwen3.5:4b",
+  "num_iterations": 6,
+  "c_exploration": 0.5,
+  "num_children_max": 2,
+  "dev_reward_initial": 0.6175666856695126,
+  "dev_reward_best": 0.6933866337889256,
+  "dev_improvement": 0.07581994811941306,
+  "test_samples": 500,
+  "parse_success_rate": 1.0,
+  "optimizer_calls": 287,
+  "evaluator_calls": 1700,
+  "total_latency_s": 1285.4,
+  "elapsed_s": 934.1,
+  "macro_f1": 0.4263933190318919,
+  "accuracy": 0.63,
+  "critical_recall_macro": 0.5230540536628089
+}

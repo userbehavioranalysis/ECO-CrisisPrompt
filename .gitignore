@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.log
+*.tmp
+
+# Local raw datasets and generated outputs.
+datasets/
+outputs/
+
+# Local model/cache artifacts.
+*.sqlite
+*.db
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# OS/editor files.
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,16 @@
+{
+  "model": "majority",
+  "fit_time_s": 0.03,
+  "infer_time_s": 0.0,
+  "num_train": 109796,
+  "num_test": 31095,
+  "f1": 0.749220651233885,
+  "precision": 0.5990030551535617,
+  "recall": 1.0,
+  "false_negative_rate": 0.0,
+  "false_negatives": 0,
+  "total_positives": 18626,
+  "accuracy": 0.5990030551535617,
+  "auc_pr": null,
+  "task": "cb_informativeness"
+}

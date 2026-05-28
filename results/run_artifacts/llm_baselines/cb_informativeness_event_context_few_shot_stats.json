@@ -1,0 +1,34 @@
+{
+  "strategy": "event_context_few_shot",
+  "task": "cb_informativeness",
+  "num_samples": 500,
+  "few_shot_k": 3,
+  "f1": 0.7485822306238186,
+  "precision": 0.868421052631579,
+  "recall": 0.6578073089700996,
+  "false_negative_rate": 0.34219269102990035,
+  "false_negatives": 103,
+  "total_positives": 301,
+  "accuracy": 0.734,
+  "auc_pr": null,
+  "parse_stats": {
+    "total": 500,
+    "parse_success": 500,
+    "parse_success_rate": 1.0,
+    "uncertain_count": 3,
+    "uncertain_rate": 0.006,
+    "avg_confidence": 0.9450599999999999
+  },
+  "cost": {
+    "total_calls": 1500,
+    "cache_hits": 0,
+    "cache_hit_rate": 0.0,
+    "total_prompt_tokens": 1093428,
+    "total_completion_tokens": 102200,
+    "total_tokens": 1195628,
+    "total_cost_usd": 0.0,
+    "total_latency_s": 3395.15,
+    "avg_latency_ms": 2263.4,
+    "avg_tokens_per_call": 797.1
+  }
+}

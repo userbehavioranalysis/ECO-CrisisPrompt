@@ -1,0 +1,18 @@
+{
+  "f1": 0.825938566552901,
+  "precision": 0.8491228070175438,
+  "recall": 0.8039867109634552,
+  "false_negative_rate": 0.19601328903654486,
+  "false_negatives": 59,
+  "total_positives": 301,
+  "accuracy": 0.796,
+  "auc_pr": null,
+  "parse_stats": {
+    "total": 500,
+    "parse_success": 500,
+    "parse_success_rate": 1.0,
+    "uncertain_count": 5,
+    "uncertain_rate": 0.01,
+    "avg_confidence": 0.94656
+  }
+}

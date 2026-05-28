@@ -1,0 +1,22 @@
+Method	Task	Model	MF1	F1	WF1	Acc	CritR	Prec	Rec
+zero_shot	humaid_standard	qwen3.5:27b	0.4844			0.6940	0.5213		
+event_context	humaid_standard	qwen3.5:27b	0.4646			0.6960	0.4982		
+few_shot	humaid_standard	qwen3.5:27b	0.4727			0.6720	0.4990		
+event_context_few_shot	humaid_standard	qwen3.5:27b	0.4758			0.6800	0.5042		
+zero_shot	cb_humanitarian	qwen3.5:27b	0.4705			0.6740	0.6177		
+event_context	cb_humanitarian	qwen3.5:27b	0.4743			0.6580	0.6296		
+few_shot	cb_humanitarian	qwen3.5:27b	0.4582			0.6520	0.5791		
+event_context_few_shot	cb_humanitarian	qwen3.5:27b	0.4491			0.6440	0.5714		
+zero_shot	cb_informativeness	qwen3.5:27b		0.7148		0.7080		0.8673	0.6080
+event_context	cb_informativeness	qwen3.5:27b		0.7227		0.7160		0.8768	0.6146
+few_shot	cb_informativeness	qwen3.5:27b		0.7400		0.7260		0.8628	0.6478
+event_context_few_shot	cb_informativeness	qwen3.5:27b		0.7486		0.7340		0.8684	0.6578
+ProTeGi	humaid_standard	qwen3.5:27b	0.4844			0.6940	0.5213		
+ProTeGi	cb_humanitarian	qwen3.5:27b	0.4705			0.6740	0.6177		
+ProTeGi	cb_informativeness	qwen3.5:27b		0.8581		0.8260		0.8429	0.8738
+IDAP-APE	humaid_standard	qwen3.5:27b	0.4949			0.7080	0.5224		
+IDAP-APE	cb_humanitarian	qwen3.5:27b	0.4436			0.6660	0.5511		
+IDAP-APE	cb_informativeness	qwen3.5:27b		0.7135		0.7060		0.8632	0.6080
+ECO-CrisisPrompt	humaid_standard	qwen3.5:27b	0.4833		0.6868	0.6620	0.5641		
+ECO-CrisisPrompt	cb_humanitarian	qwen3.5:27b	0.4803		0.7178	0.7100	0.6290		
+ECO-CrisisPrompt	cb_informativeness	qwen3.5:27b		0.8187		0.7900		0.8525	0.7874

@@ -1,0 +1,20 @@
+{
+  "model": "RoBERTa-base",
+  "task": "cb_informativeness",
+  "seed": 123,
+  "split": "test",
+  "num_train": 109796,
+  "num_dev": 16008,
+  "num_eval": 1000,
+  "num_epochs": 5,
+  "fit_time_s": 253.58,
+  "gpu_memory_peak_gb": 2.43,
+  "f1": 0.8955916473317865,
+  "precision": 0.8799392097264438,
+  "recall": 0.9118110236220472,
+  "false_negative_rate": 0.08818897637795275,
+  "false_negatives": 56,
+  "total_positives": 635,
+  "accuracy": 0.865,
+  "auc_pr": null
+}

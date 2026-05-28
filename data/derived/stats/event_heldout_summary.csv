@@ -1,0 +1,12 @@
+heldout_event	train_size	dev_size	test_size	num_train_events	test_num_classes	test_nunique_labels	has_critical_class_samples	test_critical_class_count	test_most_common_label	test_most_common_count
+canada_wildfires_2016	33074	5836	2242	10	8	8	True	1585	rescue_volunteering_or_donation_effort	934
+cyclone_idai_2019	31637	5582	3933	10	10	10	True	2875	rescue_volunteering_or_donation_effort	1869
+ecuador_earthquake_2016	33651	5938	1563	10	8	8	True	1110	injured_or_dead_people	555
+hurricane_harvey_2017	27234	4806	9112	10	9	9	True	5759	rescue_volunteering_or_donation_effort	2823
+hurricane_irma_2017	26991	4762	9399	10	9	9	True	5246	other_relevant_information	2358
+hurricane_maria_2017	28793	5081	7278	10	9	9	True	4548	rescue_volunteering_or_donation_effort	1977
+hurricane_matthew_2016	33574	5924	1654	10	9	9	True	819	sympathy_and_support	395
+italy_earthquake_aug_2016	33959	5992	1201	10	6	6	True	570	sympathy_and_support	579
+kaikoura_earthquake_2016	33114	5843	2195	10	9	9	True	735	caution_and_advice	493
+puebla_mexico_earthquake_2017	33267	5870	2015	10	8	8	True	1466	rescue_volunteering_or_donation_effort	984
+srilanka_floods_2017	34504	6088	560	10	8	8	True	416	rescue_volunteering_or_donation_effort	319

@@ -1,0 +1,252 @@
+{
+  "accuracy": 0.63,
+  "macro_f1": 0.46449792038027327,
+  "weighted_f1": 0.6390849673202615,
+  "per_class": {
+    "caution_and_advice": {
+      "precision": 0.6923076923076923,
+      "recall": 0.72,
+      "f1": 0.7058823529411765,
+      "support": 25
+    },
+    "displaced_people_and_evacuations": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "support": 2
+    },
+    "dont_know_cant_judge": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "infrastructure_and_utility_damage": {
+      "precision": 0.65,
+      "recall": 0.9285714285714286,
+      "f1": 0.7647058823529411,
+      "support": 14
+    },
+    "injured_or_dead_people": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 5
+    },
+    "missing_or_found_people": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "not_humanitarian": {
+      "precision": 0.25,
+      "recall": 0.2,
+      "f1": 0.2222222222222222,
+      "support": 10
+    },
+    "other_relevant_information": {
+      "precision": 0.15384615384615385,
+      "recall": 0.18181818181818182,
+      "f1": 0.16666666666666666,
+      "support": 11
+    },
+    "requests_or_urgent_needs": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 1
+    },
+    "rescue_volunteering_or_donation_effort": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1": 0.8333333333333334,
+      "support": 14
+    },
+    "sympathy_and_support": {
+      "precision": 0.8571428571428571,
+      "recall": 0.6666666666666666,
+      "f1": 0.75,
+      "support": 18
+    }
+  },
+  "critical_recall_macro": 0.5238095238095238,
+  "critical_recall_weighted": 0.8055555555555556,
+  "critical_recall_worst": 0.0,
+  "critical_recall_detail": {
+    "displaced_people_and_evacuations": 0.5,
+    "infrastructure_and_utility_damage": 0.9285714285714286,
+    "injured_or_dead_people": 1.0,
+    "missing_or_found_people": 0.0,
+    "requests_or_urgent_needs": 0.0,
+    "rescue_volunteering_or_donation_effort": 0.7142857142857143
+  },
+  "num_classes": 11,
+  "num_samples": 100,
+  "class_labels": [
+    "caution_and_advice",
+    "displaced_people_and_evacuations",
+    "dont_know_cant_judge",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "requests_or_urgent_needs",
+    "rescue_volunteering_or_donation_effort",
+    "sympathy_and_support"
+  ],
+  "confusion_matrix": [
+    [
+      18,
+      0,
+      0,
+      2,
+      0,
+      0,
+      3,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      13,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      2,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      1,
+      1,
+      0,
+      0,
+      2,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0,
+      10,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      12
+    ]
+  ],
+  "parse_stats": {
+    "total": 100,
+    "parse_success": 100,
+    "parse_success_rate": 1.0,
+    "uncertain_count": 2,
+    "uncertain_rate": 0.02,
+    "avg_confidence": 0.9375
+  }
+}

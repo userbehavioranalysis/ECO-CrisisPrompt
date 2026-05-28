@@ -1,0 +1,21 @@
+{
+  "method": "mcts_eco_c_qwen3.5_27b_qwen3.5_4b",
+  "task": "humaid_standard",
+  "optimizer_model": "qwen3.5:27b",
+  "evaluator_model": "qwen3.5:4b",
+  "num_iterations": 6,
+  "c_exploration": 0.5,
+  "num_children_max": 2,
+  "dev_reward_initial": 0.48155702058075034,
+  "dev_reward_best": 0.48155702058075034,
+  "dev_improvement": 0.0,
+  "test_samples": 500,
+  "parse_success_rate": 1.0,
+  "optimizer_calls": 285,
+  "evaluator_calls": 1700,
+  "total_latency_s": 708.4,
+  "elapsed_s": 714.2,
+  "macro_f1": 0.4211955749308814,
+  "accuracy": 0.618,
+  "critical_recall_macro": 0.5187197852451032
+}

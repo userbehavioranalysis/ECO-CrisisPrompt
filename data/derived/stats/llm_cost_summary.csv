@@ -1,0 +1,4 @@
+strategy	task	total_cost_usd	total_tokens	total_calls	cache_hit_rate	avg_tokens_per_call
+event_context_few_shot	humaid_standard	0.0	440516	500	0.0	881.0
+event_context_few_shot	cb_humanitarian	0.0	886112	1000	0.0	886.1
+event_context_few_shot	cb_informativeness	0.0	1195628	1500	0.0	797.1

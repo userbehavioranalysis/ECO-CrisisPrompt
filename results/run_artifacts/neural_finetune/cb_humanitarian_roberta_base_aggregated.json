@@ -1,0 +1,89 @@
+{
+  "model": "RoBERTa-base",
+  "task": "cb_humanitarian",
+  "num_seeds": 3,
+  "num_train": 61235,
+  "num_test": 17365,
+  "fit_time_s_total": 1949.39,
+  "gpu_memory_peak_gb_max": 2.43,
+  "accuracy": {
+    "mean": 0.8699,
+    "std": 0.0031,
+    "n": 3
+  },
+  "macro_f1": {
+    "mean": 0.7459,
+    "std": 0.0071,
+    "n": 3
+  },
+  "weighted_f1": {
+    "mean": 0.8704,
+    "std": 0.0026,
+    "n": 3
+  },
+  "critical_recall_macro": {
+    "mean": 0.7189,
+    "std": 0.0077,
+    "n": 3
+  },
+  "critical_recall_weighted": {
+    "mean": 0.8152,
+    "std": 0.01,
+    "n": 3
+  },
+  "critical_recall_worst": {
+    "mean": 0.4922,
+    "std": 0.0302,
+    "n": 3
+  },
+  "per_seed": [
+    {
+      "model": "RoBERTa-base",
+      "task": "cb_humanitarian",
+      "seed": 123,
+      "num_train": 61235,
+      "num_test": 17365,
+      "num_classes": 10,
+      "fit_time_s": 676.25,
+      "gpu_memory_peak_gb": 2.42,
+      "accuracy": 0.8733083789231212,
+      "macro_f1": 0.7529032940232135,
+      "weighted_f1": 0.873239238402223,
+      "critical_recall_macro": 0.7275829472561895,
+      "critical_recall_weighted": 0.8138375233741949,
+      "critical_recall_worst": 0.5252525252525253
+    },
+    {
+      "model": "RoBERTa-base",
+      "task": "cb_humanitarian",
+      "seed": 42,
+      "num_train": 61235,
+      "num_test": 17365,
+      "num_classes": 10,
+      "fit_time_s": 659.98,
+      "gpu_memory_peak_gb": 2.43,
+      "accuracy": 0.869046933486899,
+      "macro_f1": 0.7460639572632151,
+      "weighted_f1": 0.869926318655147,
+      "critical_recall_macro": 0.7165831236286313,
+      "critical_recall_weighted": 0.8258882194057761,
+      "critical_recall_worst": 0.46601941747572817
+    },
+    {
+      "model": "RoBERTa-base",
+      "task": "cb_humanitarian",
+      "seed": 456,
+      "num_train": 61235,
+      "num_test": 17365,
+      "num_classes": 10,
+      "fit_time_s": 613.16,
+      "gpu_memory_peak_gb": 2.43,
+      "accuracy": 0.8672041462712352,
+      "macro_f1": 0.738688533238659,
+      "weighted_f1": 0.8681835632742063,
+      "critical_recall_macro": 0.7126337364928242,
+      "critical_recall_weighted": 0.805942239767297,
+      "critical_recall_worst": 0.4854368932038835
+    }
+  ]
+}

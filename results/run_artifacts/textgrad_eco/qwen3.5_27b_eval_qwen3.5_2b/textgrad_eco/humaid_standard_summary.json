@@ -1,0 +1,21 @@
+{
+  "method": "textgrad_eco_c_qwen3.5_27b_qwen3.5_2b",
+  "task": "humaid_standard",
+  "optimizer_model": "qwen3.5:27b",
+  "evaluator_model": "qwen3.5:2b",
+  "num_iterations": 5,
+  "patience": 2,
+  "num_candidates": 2,
+  "dev_reward_initial": 0.3606061052713824,
+  "dev_reward_best": 0.45175246062612373,
+  "dev_improvement": 0.0911463553547413,
+  "test_samples": 500,
+  "parse_success_rate": 0.998,
+  "optimizer_calls": 175,
+  "evaluator_calls": 1600,
+  "total_latency_s": 1171.7,
+  "elapsed_s": 865.9,
+  "macro_f1": 0.3270636453122999,
+  "accuracy": 0.41,
+  "critical_recall_macro": 0.3499484790174488
+}

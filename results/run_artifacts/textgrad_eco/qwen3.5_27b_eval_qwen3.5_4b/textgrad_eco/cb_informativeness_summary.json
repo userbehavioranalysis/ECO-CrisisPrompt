@@ -1,0 +1,21 @@
+{
+  "method": "textgrad_eco_c_qwen3.5_27b_qwen3.5_4b",
+  "task": "cb_informativeness",
+  "optimizer_model": "qwen3.5:27b",
+  "evaluator_model": "qwen3.5:4b",
+  "num_iterations": 5,
+  "patience": 2,
+  "num_candidates": 2,
+  "dev_reward_initial": 0.6295454545454546,
+  "dev_reward_best": 0.7657894736842106,
+  "dev_improvement": 0.13624401913875595,
+  "test_samples": 500,
+  "parse_success_rate": 1.0,
+  "optimizer_calls": 169,
+  "evaluator_calls": 1600,
+  "total_latency_s": 1213.0,
+  "elapsed_s": 898.2,
+  "f1": 0.4889975550122249,
+  "precision": 0.9259259259259259,
+  "recall": 0.33222591362126247
+}

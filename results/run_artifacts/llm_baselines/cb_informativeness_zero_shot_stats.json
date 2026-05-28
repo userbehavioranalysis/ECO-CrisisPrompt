@@ -1,0 +1,34 @@
+{
+  "strategy": "zero_shot",
+  "task": "cb_informativeness",
+  "num_samples": 500,
+  "few_shot_k": 0,
+  "f1": 0.71484375,
+  "precision": 0.8672985781990521,
+  "recall": 0.6079734219269103,
+  "false_negative_rate": 0.3920265780730897,
+  "false_negatives": 118,
+  "total_positives": 301,
+  "accuracy": 0.708,
+  "auc_pr": null,
+  "parse_stats": {
+    "total": 500,
+    "parse_success": 500,
+    "parse_success_rate": 1.0,
+    "uncertain_count": 1,
+    "uncertain_rate": 0.002,
+    "avg_confidence": 0.94986
+  },
+  "cost": {
+    "total_calls": 1500,
+    "cache_hits": 60,
+    "cache_hit_rate": 0.04,
+    "total_prompt_tokens": 763463,
+    "total_completion_tokens": 102074,
+    "total_tokens": 865537,
+    "total_cost_usd": 0.0,
+    "total_latency_s": 3084.4,
+    "avg_latency_ms": 2056.3,
+    "avg_tokens_per_call": 577.0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "model": "BERTweet-base",
+  "task": "cb_humanitarian",
+  "seed": 456,
+  "num_train": 61235,
+  "num_test": 17365,
+  "num_classes": 10,
+  "fit_time_s": 439.62,
+  "gpu_memory_peak_gb": 2.58,
+  "accuracy": 0.8409444284480276,
+  "macro_f1": 0.6681014970056812,
+  "weighted_f1": 0.8440087156030627,
+  "critical_recall_macro": 0.6210008979562042,
+  "critical_recall_weighted": 0.7893205900685643,
+  "critical_recall_worst": 0.2912621359223301,
+  "per_class": {
+    "caution_and_advice": {
+      "precision": 0.657672849915683,
+      "recall": 0.6689536878216124,
+      "f1": 0.6632653061224489,
+      "support": 583
+    },
+    "displaced_people_and_evacuations": {
+      "precision": 0.37662337662337664,
+      "recall": 0.29292929292929293,
+      "f1": 0.32954545454545453,
+      "support": 99
+    },
+    "infrastructure_and_utility_damage": {
+      "precision": 0.6527050610820244,
+      "recall": 0.7450199203187251,
+      "f1": 0.695813953488372,
+      "support": 1004
+    },
+    "injured_or_dead_people": {
+      "precision": 0.7504990019960079,
+      "recall": 0.6702317290552585,
+      "f1": 0.7080979284369114,
+      "support": 561
+    },
+    "missing_or_found_people": {
+      "precision": 0.3448275862068966,
+      "recall": 0.2912621359223301,
+      "f1": 0.3157894736842105,
+      "support": 103
+    },
+    "not_humanitarian": {
+      "precision": 0.9463728954479318,
+      "recall": 0.8878705148205929,
+      "f1": 0.916188751383439,
+      "support": 10256
+    },
+    "other_relevant_information": {
+      "precision": 0.6206482593037215,
+      "recall": 0.746031746031746,
+      "f1": 0.6775884665792923,
+      "support": 693
+    },
+    "requests_or_urgent_needs": {
+      "precision": 0.8912732474964234,
+      "recall": 0.9081632653061225,
+      "f1": 0.8996389891696751,
+      "support": 1372
+    },
+    "rescue_volunteering_or_donation_effort": {
+      "precision": 0.727176220806794,
+      "recall": 0.8183990442054958,
+      "f1": 0.7700955593029792,
+      "support": 1674
+    },
+    "sympathy_and_support": {
+      "precision": 0.6462418300653595,
+      "recall": 0.7754901960784314,
+      "f1": 0.7049910873440285,
+      "support": 1020
+    }
+  }
+}

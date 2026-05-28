@@ -1,0 +1,4 @@
+strategy	task	parse_success_rate	uncertain_rate	total_samples
+event_context_few_shot	humaid_standard	1.0	0.008	500
+event_context_few_shot	cb_humanitarian	1.0	0.036	500
+event_context_few_shot	cb_informativeness	1.0	0.006	500

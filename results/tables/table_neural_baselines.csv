@@ -1,0 +1,7 @@
+model	task	num_seeds	num_train	num_test	fit_time_s_total	gpu_memory_peak_gb	accuracy	accuracy_std	macro_f1	macro_f1_std	weighted_f1	weighted_f1_std	critical_recall_macro	critical_recall_macro_std	critical_recall_weighted	critical_recall_weighted_std	critical_recall_worst	critical_recall_worst_std	f1	f1_std	precision	precision_std	recall	recall_std	false_negative_rate	false_negative_rate_std
+BERTweet-base	cb_humanitarian	3	61235	17365	1748.95	2.58	0.8528	0.0147	0.6936	0.0344	0.8545	0.0132	0.6476	0.03	0.7978	0.0073	0.2874	0.0835								
+RoBERTa-base	cb_humanitarian	3	61235	17365	1949.39	2.43	0.8699	0.0031	0.7459	0.0071	0.8704	0.0026	0.7189	0.0077	0.8152	0.01	0.4922	0.0302								
+BERTweet-base	cb_informativeness	3	109796	31095	778.5	2.58													0.8951	0.0007	0.8834	0.0105	0.9073	0.0114	0.0927	0.0114
+RoBERTa-base	cb_informativeness	3	109796	31095	716.06	2.43													0.8941	0.0037	0.8829	0.0059	0.9056	0.0102	0.0944	0.0102
+BERTweet-base	humaid_standard	3	28802	8157	1503.21	2.58	0.7864	0.0013	0.6697	0.0036	0.7818	0.002	0.7166	0.0027	0.8895	0.0049	0.0	0.0								
+RoBERTa-base	humaid_standard	3	28802	8157	1133.92	2.43	0.7834	0.0083	0.6848	0.0451	0.7762	0.009	0.7368	0.0485	0.8979	0.0057	0.1667	0.2887								

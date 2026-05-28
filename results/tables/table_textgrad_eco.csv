@@ -1,0 +1,2 @@
+accuracy	critical_recall_macro	dev_improvement	dev_reward_best	dev_reward_initial	elapsed_s	evaluator_calls	evaluator_model	macro_f1	method	num_candidates	num_iterations	optimizer_calls	optimizer_model	parse_success_rate	patience	task	test_samples	total_latency_s
+0.664	0.5557540177457863	0.0545927687146921	0.6355360876448002	0.5809433189301081	798.6	1600	qwen3.5:9b	0.4559490855662664	textgrad_eco_c_qwen3.5_27b_qwen3.5_9b	2	5	175	qwen3.5:27b	1.0	2	humaid_standard	500	1297.7

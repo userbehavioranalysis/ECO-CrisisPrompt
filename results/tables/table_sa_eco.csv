@@ -1,0 +1,2 @@
+alpha_decay	dev_improvement	dev_reward_best	dev_reward_initial	elapsed_s	evaluator_calls	evaluator_model	f1	method	num_iterations	optimizer_calls	optimizer_model	parse_success_rate	patience	precision	recall	t_initial	task	test_samples	total_latency_s
+0.8	0.12752525252525249	0.7570707070707071	0.6295454545454546	874.3	1200	qwen3.5:4b	0.6666666666666666	sa_eco_c_qwen3.5_27b_qwen3.5_4b	6	268	qwen3.5:27b	1.0	3	0.8670212765957447	0.5415282392026578	0.5	cb_informativeness	500	1252.3

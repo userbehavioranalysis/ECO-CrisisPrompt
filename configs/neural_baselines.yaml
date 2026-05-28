@@ -1,0 +1,37 @@
+# Neural fine-tuning baseline configuration
+
+# Model configurations
+models:
+  roberta_base:
+    name: "roberta-base"
+    type: "roberta"
+    max_seq_length: 128
+  
+  bertweet_base:
+    name: "vinai/bertweet-base"
+    type: "bertweet"
+    max_seq_length: 128
+
+# Training hyperparameters
+training:
+  batch_size: 16
+  eval_batch_size: 32
+  learning_rate: 2e-5
+  num_epochs: 10
+  warmup_ratio: 0.1
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+  early_stopping_patience: 3
+  early_stopping_metric: "macro_f1"
+  
+  # For downsampled runs (CRISISBENCH train set is huge)
+  max_train_samples: null  # null = use all, or set to e.g. 20000
+
+# Hardware
+hardware:
+  fp16: true
+  dataloader_num_workers: 2
+
+# Reproducibility
+reproducibility:
+  seeds: [42, 123, 456]

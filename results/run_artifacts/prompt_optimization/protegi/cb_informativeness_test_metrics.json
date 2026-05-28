@@ -1,0 +1,10 @@
+{
+  "f1": 0.8580750407830342,
+  "precision": 0.842948717948718,
+  "recall": 0.8737541528239202,
+  "false_negative_rate": 0.12624584717607973,
+  "false_negatives": 38,
+  "total_positives": 301,
+  "accuracy": 0.826,
+  "auc_pr": null
+}

@@ -1,0 +1,2 @@
+c_exploration	dev_improvement	dev_reward_best	dev_reward_initial	elapsed_s	evaluator_calls	evaluator_model	f1	method	num_children_max	num_iterations	optimizer_calls	optimizer_model	parse_success_rate	precision	recall	task	test_samples	total_latency_s
+0.5	0.029150197628458496	0.6586956521739131	0.6295454545454546	851.1	1700	qwen3.5:4b	0.47058823529411764	mcts_eco_c_qwen3.5_27b_qwen3.5_4b	2	6	283	qwen3.5:27b	1.0	0.897196261682243	0.31893687707641194	cb_informativeness	500	1207.5

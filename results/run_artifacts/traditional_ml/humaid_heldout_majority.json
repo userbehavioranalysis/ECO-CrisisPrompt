@@ -1,0 +1,860 @@
+{
+  "model": "majority",
+  "task": "humaid_heldout",
+  "num_splits": 11,
+  "macro_f1_mean": 0.04655335142690902,
+  "macro_f1_std": 0.016374466481682455,
+  "macro_f1_worst": 0.01723563696919234,
+  "critical_recall_mean": 0.16666666666666669,
+  "critical_recall_worst": 0.16666666666666666,
+  "per_split": [
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 33074,
+      "num_test": 2242,
+      "accuracy": 0.41659232827832293,
+      "macro_f1": 0.05881612090680101,
+      "weighted_f1": 0.24502344748863578,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.5892744479495268,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 106
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 380
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 251
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 79
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 311
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.41659232827832293,
+          "recall": 1.0,
+          "f1": 0.5881612090680101,
+          "support": 934
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 161
+        }
+      },
+      "heldout_event": "canada_wildfires_2016",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 31637,
+      "num_test": 3933,
+      "accuracy": 0.475209763539283,
+      "macro_f1": 0.06442605997931747,
+      "weighted_f1": 0.3061589272853912,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.6500869565217391,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 89
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 57
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 354
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 433
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 19
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 80
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 407
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 143
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.475209763539283,
+          "recall": 1.0,
+          "f1": 0.6442605997931747,
+          "support": 1869
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 482
+        }
+      },
+      "heldout_event": "cyclone_idai_2019",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 33651,
+      "num_test": 1563,
+      "accuracy": 0.25207933461292387,
+      "macro_f1": 0.040265712825753704,
+      "weighted_f1": 0.10150154096831068,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.35495495495495494,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 30
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 70
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 555
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 23
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 81
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 91
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.25207933461292387,
+          "recall": 1.0,
+          "f1": 0.402657128257537,
+          "support": 394
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 319
+        }
+      },
+      "heldout_event": "ecuador_earthquake_2016",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 27234,
+      "num_test": 9112,
+      "accuracy": 0.309811237928007,
+      "macro_f1": 0.04730624214495182,
+      "weighted_f1": 0.14656005440649583,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.49018926897030735,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 541
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 688
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1217
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 698
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 410
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1767
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 333
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.309811237928007,
+          "recall": 1.0,
+          "f1": 0.4730624214495182,
+          "support": 2823
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 635
+        }
+      },
+      "heldout_event": "hurricane_harvey_2017",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 26991,
+      "num_test": 9399,
+      "accuracy": 0.16916693265240984,
+      "macro_f1": 0.028938028938028937,
+      "weighted_f1": 0.04895357592453028,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.3030880670987419,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 613
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 755
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1881
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 894
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 615
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2358
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 126
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.16916693265240984,
+          "recall": 1.0,
+          "f1": 0.28938028938028937,
+          "support": 1590
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 567
+        }
+      },
+      "heldout_event": "hurricane_irma_2017",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 28793,
+      "num_test": 7278,
+      "accuracy": 0.27164056059356967,
+      "macro_f1": 0.04272285251215559,
+      "weighted_f1": 0.11605259606558341,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.4346965699208443,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 220
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 131
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1427
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 302
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 270
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1568
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 711
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.27164056059356967,
+          "recall": 1.0,
+          "f1": 0.4272285251215559,
+          "support": 1977
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 672
+        }
+      },
+      "heldout_event": "hurricane_maria_2017",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.02,
+      "infer_time_s": 0.0,
+      "num_train": 33574,
+      "num_test": 1654,
+      "accuracy": 0.19709794437726724,
+      "macro_f1": 0.03292929292929293,
+      "weighted_f1": 0.06490295946160517,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.398046398046398,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 36
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 38
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 178
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 224
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 76
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 328
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 53
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.19709794437726724,
+          "recall": 1.0,
+          "f1": 0.3292929292929293,
+          "support": 326
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 395
+        }
+      },
+      "heldout_event": "hurricane_matthew_2016",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 33959,
+      "num_test": 1201,
+      "accuracy": 0.2597835137385512,
+      "macro_f1": 0.04124256444150694,
+      "weighted_f1": 0.10714138306203301,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.5473684210526316,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 54
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 174
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 52
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 30
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.2597835137385512,
+          "recall": 1.0,
+          "f1": 0.4124256444150694,
+          "support": 312
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 579
+        }
+      },
+      "heldout_event": "italy_earthquake_aug_2016",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 33114,
+      "num_test": 2195,
+      "accuracy": 0.09430523917995444,
+      "macro_f1": 0.01723563696919234,
+      "weighted_f1": 0.016254108667985486,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.2816326530612245,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 493
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 87
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 312
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 105
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 224
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 311
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 24
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.09430523917995444,
+          "recall": 1.0,
+          "f1": 0.1723563696919234,
+          "support": 207
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 432
+        }
+      },
+      "heldout_event": "kaikoura_earthquake_2016",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 33267,
+      "num_test": 2015,
+      "accuracy": 0.48833746898263025,
+      "macro_f1": 0.065621873957986,
+      "weighted_f1": 0.3204561983854006,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.6712141882673943,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 35
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 167
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 254
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 38
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 109
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 61
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.48833746898263025,
+          "recall": 1.0,
+          "f1": 0.65621873957986,
+          "support": 984
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 367
+        }
+      },
+      "heldout_event": "puebla_mexico_earthquake_2017",
+      "num_train_events": 10
+    },
+    {
+      "model": "majority",
+      "fit_time_s": 0.01,
+      "infer_time_s": 0.0,
+      "num_train": 34504,
+      "num_test": 560,
+      "accuracy": 0.5696428571428571,
+      "macro_f1": 0.07258248009101251,
+      "weighted_f1": 0.41346091337558916,
+      "critical_recall_macro": 0.16666666666666666,
+      "critical_recall_weighted": 0.7668269230769231,
+      "critical_recall_worst": 0.0,
+      "per_class": {
+        "caution_and_advice": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 28
+        },
+        "displaced_people_and_evacuations": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "infrastructure_and_utility_damage": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 17
+        },
+        "injured_or_dead_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 46
+        },
+        "missing_or_found_people": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "not_humanitarian": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 20
+        },
+        "other_relevant_information": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 56
+        },
+        "requests_or_urgent_needs": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 34
+        },
+        "rescue_volunteering_or_donation_effort": {
+          "precision": 0.5696428571428571,
+          "recall": 1.0,
+          "f1": 0.7258248009101251,
+          "support": 319
+        },
+        "sympathy_and_support": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 40
+        }
+      },
+      "heldout_event": "srilanka_floods_2017",
+      "num_train_events": 10
+    }
+  ],
+  "fit_time_total_s": 0.12
+}

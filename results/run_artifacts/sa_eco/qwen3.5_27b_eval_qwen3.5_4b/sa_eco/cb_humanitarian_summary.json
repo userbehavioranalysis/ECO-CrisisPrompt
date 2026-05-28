@@ -1,0 +1,22 @@
+{
+  "method": "sa_eco_c_qwen3.5_27b_qwen3.5_4b",
+  "task": "cb_humanitarian",
+  "optimizer_model": "qwen3.5:27b",
+  "evaluator_model": "qwen3.5:4b",
+  "num_iterations": 6,
+  "patience": 3,
+  "t_initial": 0.5,
+  "alpha_decay": 0.8,
+  "dev_reward_initial": 0.6175666856695126,
+  "dev_reward_best": 0.7054811350265895,
+  "dev_improvement": 0.08791444935707693,
+  "test_samples": 500,
+  "parse_success_rate": 1.0,
+  "optimizer_calls": 270,
+  "evaluator_calls": 1200,
+  "total_latency_s": 1640.2,
+  "elapsed_s": 1282.0,
+  "macro_f1": 0.42420679485266904,
+  "accuracy": 0.65,
+  "critical_recall_macro": 0.5035773999522289
+}

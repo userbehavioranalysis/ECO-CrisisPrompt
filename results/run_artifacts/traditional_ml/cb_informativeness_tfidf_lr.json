@@ -1,0 +1,16 @@
+{
+  "model": "tfidf_lr",
+  "fit_time_s": 5.78,
+  "infer_time_s": 0.57,
+  "num_train": 109796,
+  "num_test": 31095,
+  "f1": 0.8720587417255382,
+  "precision": 0.9047206832871653,
+  "recall": 0.8416729303124665,
+  "false_negative_rate": 0.15832706968753354,
+  "false_negatives": 2949,
+  "total_positives": 18626,
+  "accuracy": 0.8520662485930214,
+  "auc_pr": null,
+  "task": "cb_informativeness"
+}

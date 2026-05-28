@@ -1,0 +1,252 @@
+{
+  "accuracy": 0.702,
+  "macro_f1": 0.5015603149962108,
+  "weighted_f1": 0.7195708768132889,
+  "per_class": {
+    "caution_and_advice": {
+      "precision": 0.42857142857142855,
+      "recall": 0.5714285714285714,
+      "f1": 0.4897959183673469,
+      "support": 21
+    },
+    "displaced_people_and_evacuations": {
+      "precision": 0.9387755102040817,
+      "recall": 0.6052631578947368,
+      "f1": 0.736,
+      "support": 76
+    },
+    "dont_know_cant_judge": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "infrastructure_and_utility_damage": {
+      "precision": 0.8372093023255814,
+      "recall": 0.6428571428571429,
+      "f1": 0.7272727272727273,
+      "support": 56
+    },
+    "injured_or_dead_people": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1": 0.6666666666666666,
+      "support": 4
+    },
+    "missing_or_found_people": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "not_humanitarian": {
+      "precision": 0.25,
+      "recall": 0.5625,
+      "f1": 0.34615384615384615,
+      "support": 16
+    },
+    "other_relevant_information": {
+      "precision": 0.3522727272727273,
+      "recall": 0.44285714285714284,
+      "f1": 0.3924050632911392,
+      "support": 70
+    },
+    "requests_or_urgent_needs": {
+      "precision": 0.5,
+      "recall": 0.5714285714285714,
+      "f1": 0.5333333333333333,
+      "support": 7
+    },
+    "rescue_volunteering_or_donation_effort": {
+      "precision": 0.8872549019607843,
+      "recall": 0.8578199052132701,
+      "f1": 0.8722891566265061,
+      "support": 211
+    },
+    "sympathy_and_support": {
+      "precision": 0.7631578947368421,
+      "recall": 0.7435897435897436,
+      "f1": 0.7532467532467533,
+      "support": 39
+    }
+  },
+  "critical_recall_macro": 0.5712281295656202,
+  "critical_recall_weighted": 0.7627118644067796,
+  "critical_recall_worst": 0.0,
+  "critical_recall_detail": {
+    "displaced_people_and_evacuations": 0.6052631578947368,
+    "infrastructure_and_utility_damage": 0.6428571428571429,
+    "injured_or_dead_people": 0.75,
+    "missing_or_found_people": 0.0,
+    "requests_or_urgent_needs": 0.5714285714285714,
+    "rescue_volunteering_or_donation_effort": 0.8578199052132701
+  },
+  "num_classes": 11,
+  "num_samples": 500,
+  "class_labels": [
+    "caution_and_advice",
+    "displaced_people_and_evacuations",
+    "dont_know_cant_judge",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "requests_or_urgent_needs",
+    "rescue_volunteering_or_donation_effort",
+    "sympathy_and_support"
+  ],
+  "confusion_matrix": [
+    [
+      12,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      46,
+      0,
+      3,
+      0,
+      0,
+      1,
+      11,
+      0,
+      9,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      36,
+      0,
+      0,
+      4,
+      14,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      9,
+      4,
+      0,
+      1,
+      0
+    ],
+    [
+      10,
+      0,
+      0,
+      2,
+      1,
+      0,
+      16,
+      31,
+      1,
+      6,
+      3
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      3,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      4,
+      18,
+      1,
+      181,
+      4
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      2,
+      3,
+      29
+    ]
+  ],
+  "parse_stats": {
+    "total": 500,
+    "parse_success": 500,
+    "parse_success_rate": 1.0,
+    "uncertain_count": 2,
+    "uncertain_rate": 0.004,
+    "avg_confidence": 0.9439
+  }
+}

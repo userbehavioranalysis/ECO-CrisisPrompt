@@ -1,0 +1,244 @@
+{
+  "accuracy": 0.674,
+  "macro_f1": 0.4705385762511229,
+  "weighted_f1": 0.7044366462727649,
+  "per_class": {
+    "caution_and_advice": {
+      "precision": 0.47058823529411764,
+      "recall": 0.42105263157894735,
+      "f1": 0.4444444444444444,
+      "support": 19
+    },
+    "displaced_people_and_evacuations": {
+      "precision": 0.35714285714285715,
+      "recall": 0.7142857142857143,
+      "f1": 0.47619047619047616,
+      "support": 7
+    },
+    "dont_know_cant_judge": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 0
+    },
+    "infrastructure_and_utility_damage": {
+      "precision": 0.6153846153846154,
+      "recall": 0.5714285714285714,
+      "f1": 0.5925925925925926,
+      "support": 28
+    },
+    "injured_or_dead_people": {
+      "precision": 0.41935483870967744,
+      "recall": 0.7222222222222222,
+      "f1": 0.5306122448979592,
+      "support": 18
+    },
+    "missing_or_found_people": {
+      "precision": 0.5,
+      "recall": 0.5714285714285714,
+      "f1": 0.5333333333333333,
+      "support": 7
+    },
+    "not_humanitarian": {
+      "precision": 0.941908713692946,
+      "recall": 0.761744966442953,
+      "f1": 0.8423005565862709,
+      "support": 298
+    },
+    "other_relevant_information": {
+      "precision": 0.02564102564102564,
+      "recall": 0.043478260869565216,
+      "f1": 0.03225806451612903,
+      "support": 23
+    },
+    "requests_or_urgent_needs": {
+      "precision": 0.6842105263157895,
+      "recall": 0.38235294117647056,
+      "f1": 0.49056603773584906,
+      "support": 34
+    },
+    "rescue_volunteering_or_donation_effort": {
+      "precision": 0.64,
+      "recall": 0.7441860465116279,
+      "f1": 0.6881720430107527,
+      "support": 43
+    },
+    "sympathy_and_support": {
+      "precision": 0.4186046511627907,
+      "recall": 0.782608695652174,
+      "f1": 0.5454545454545454,
+      "support": 23
+    }
+  },
+  "critical_recall_macro": 0.6176506778421963,
+  "critical_recall_weighted": 0.6058394160583942,
+  "critical_recall_worst": 0.38235294117647056,
+  "critical_recall_detail": {
+    "displaced_people_and_evacuations": 0.7142857142857143,
+    "infrastructure_and_utility_damage": 0.5714285714285714,
+    "injured_or_dead_people": 0.7222222222222222,
+    "missing_or_found_people": 0.5714285714285714,
+    "requests_or_urgent_needs": 0.38235294117647056,
+    "rescue_volunteering_or_donation_effort": 0.7441860465116279
+  },
+  "num_classes": 11,
+  "num_samples": 500,
+  "class_labels": [
+    "caution_and_advice",
+    "displaced_people_and_evacuations",
+    "dont_know_cant_judge",
+    "infrastructure_and_utility_damage",
+    "injured_or_dead_people",
+    "missing_or_found_people",
+    "not_humanitarian",
+    "other_relevant_information",
+    "requests_or_urgent_needs",
+    "rescue_volunteering_or_donation_effort",
+    "sympathy_and_support"
+  ],
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      16,
+      1,
+      0,
+      1,
+      7,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      13,
+      0,
+      3,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      4,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      4,
+      11,
+      7,
+      1,
+      1,
+      227,
+      11,
+      2,
+      7,
+      22
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      14,
+      2,
+      3,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      0,
+      1,
+      0,
+      2,
+      6,
+      13,
+      9,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      2,
+      3,
+      2,
+      32,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      1,
+      18
+    ]
+  ]
+}
